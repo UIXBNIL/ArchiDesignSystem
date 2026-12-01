@@ -1,0 +1,49 @@
+import { Meta, Unstyled } from '@storybook/addon-docs/blocks';
+
+<Meta title="Changelog" />
+
+<Unstyled>
+  <div className="space-y-6 py-2 font-sans text-[var(--archi-content-text-body)]">
+    <div className="rounded-[var(--archi-rounded-2-xl)] border border-[var(--archi-stroke-neutral)] bg-[var(--archi-background-default)] p-6">
+      <div className="mb-2 flex items-center gap-3">
+        <span className="rounded-[var(--archi-rounded-md)] bg-[var(--archi-background-brand-muted)] px-2.5 py-0.5 text-xs font-bold text-[var(--archi-content-text-brand-strong)]">
+          v1.0.0
+        </span>
+        <span className="text-xs text-[var(--archi-content-text-caption)]">
+          Initial Archi Foundation Release
+        </span>
+      </div>
+      <h1 className="mb-4 text-2xl font-bold text-[var(--archi-content-text-title)]">
+        Changelog
+      </h1>
+      <ul className="list-disc space-y-2 pl-5 text-sm leading-6">
+        <li>
+          Sinkronisasi lengkap <strong>332 CSS variables</strong> dan <code>tokens.json</code> dari
+          Figma <em>Archi Foundation</em>.
+        </li>
+        <li>
+          Integrasi <strong>Tailwind CSS v4</strong> melalui <code>@theme</code> di{' '}
+          <code>src/index.css</code>.
+        </li>
+        <li>
+          Penambahan komponen <strong>Avatar v1.0</strong> dengan varian <code>formal</code> (XL–XS,
+          circle/square/landscape) dan <code>casual</code> (96–24px, photo/default, online dot).
+        </li>
+        <li>
+          Penambahan komponen <strong>Banner v1.0</strong> dengan varian <code>formal</code> (
+          <code>informative</code> / <code>alert</code>) dan <code>casual</code> (
+          <code>outline</code> / <code>fill</code> × 6 state semantik).
+        </li>
+        <li>
+          Penambahan komponen <strong>Icon</strong> dengan <strong>2.122 icon</strong> across 18
+          kategori dan 5 style (<code>filled</code>, <code>outlined</code>, <code>round</code>,{' '}
+          <code>sharp</code>, <code>two-tone</code>) + ikon khusus Figma, terintegrasi ke Avatar &amp;
+          Banner.
+        </li>
+        <li>
+          Penambahan dokumentasi Storybook interaktif, Controls, dan Explorer Token.
+        </li>
+      </ul>
+    </div>
+  </div>
+</Unstyled>

@@ -1,0 +1,42 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Subtitle,
+  Title,
+  Unstyled,
+} from '@storybook/addon-docs/blocks';
+import * as IconStories from './Icon.stories';
+import { IconShowcase } from '../showcase/IconShowcase';
+
+<Meta of={IconStories} />
+
+<Title>Icon</Title>
+<Subtitle>
+  Archi Foundation Icon Library — 2,122 Icons × 5 Styles (Figma 202:1815)
+</Subtitle>
+
+Seluruh koleksi **2.122 icon** dari section **Icon** di Figma Archi Foundation (`node-id=202:1815`) yang terbagi dalam **18 kategori** dan **5 style** (`Filled`, `Outlined`, `Round`, `Sharp`, `Two Tone`), ditambah ikon khusus komponen (`archi-profile` &amp; `archi-notification`).
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## 5 Style Variants
+
+<Canvas of={IconStories.Styles} />
+
+## Core Component Icons
+
+Ikon yang digunakan langsung di dalam komponen **Avatar**, **Banner**, dan **Guidelines** diekspor dari Figma dan dirender melalui `<Icon />`.
+
+<Canvas of={IconStories.CoreComponentIcons} />
+
+## All Icons Browser (Click to Copy)
+
+<Unstyled>
+  <IconShowcase />
+</Unstyled>

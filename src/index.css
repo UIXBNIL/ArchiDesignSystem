@@ -1,0 +1,108 @@
+@import "tailwindcss";
+@import "./tokens/tokens.css";
+
+@theme {
+  --font-sans: var(--archi-font-family-plus-jakarta-sans);
+
+  /* Brand & Accents */
+  --color-brand-50: var(--archi-color-brand-50);
+  --color-brand-100: var(--archi-color-brand-100);
+  --color-brand-200: var(--archi-color-brand-200);
+  --color-brand-300: var(--archi-color-brand-300);
+  --color-brand-400: var(--archi-color-brand-400);
+  --color-brand-500: var(--archi-color-brand-500);
+  --color-brand-600: var(--archi-color-brand-600);
+  --color-brand-700: var(--archi-color-brand-700);
+  --color-brand-800: var(--archi-color-brand-800);
+  --color-brand-900: var(--archi-color-brand-900);
+  --color-brand-1000: var(--archi-color-brand-1000);
+
+  /* Semantic Surfaces & Content */
+  --color-bg-default: var(--archi-background-default);
+  --color-bg-neutral-fainted: var(--archi-background-neutral-fainted);
+  --color-bg-neutral-muted: var(--archi-background-neutral-muted);
+  --color-bg-neutral-subtle: var(--archi-background-neutral-subtle);
+  --color-bg-neutral-strong: var(--archi-background-neutral-strong);
+  --color-bg-brand-strong: var(--archi-background-brand-strong);
+  --color-bg-brand-muted: var(--archi-background-brand-muted);
+  --color-bg-positive-strong: var(--archi-background-positive-strong);
+  --color-bg-positive-muted: var(--archi-background-positive-muted);
+  --color-bg-warning-strong: var(--archi-background-warning-strong);
+  --color-bg-warning-muted: var(--archi-background-warning-muted);
+  --color-bg-danger-strong: var(--archi-background-danger-strong);
+  --color-bg-danger-muted: var(--archi-background-danger-muted);
+  --color-bg-informative-strong: var(--archi-background-informative-strong);
+  --color-bg-informative-muted: var(--archi-background-informative-muted);
+
+  --color-text-title: var(--archi-content-text-title);
+  --color-text-body: var(--archi-content-text-body);
+  --color-text-caption: var(--archi-content-text-caption);
+  --color-text-subtle: var(--archi-content-text-body-subtle);
+  --color-text-disable: var(--archi-content-text-disable);
+  --color-text-invert: var(--archi-content-text-body-invert);
+  --color-text-brand: var(--archi-content-text-brand);
+  --color-text-positive: var(--archi-content-text-positive);
+  --color-text-warning: var(--archi-content-text-warning);
+  --color-text-danger: var(--archi-content-text-danger);
+  --color-text-informative: var(--archi-content-text-informative);
+
+  --color-stroke-neutral: var(--archi-stroke-neutral);
+  --color-stroke-neutral-strong: var(--archi-stroke-neutral-strong);
+  --color-stroke-brand: var(--archi-stroke-brand);
+  --color-stroke-positive: var(--archi-stroke-positive);
+  --color-stroke-danger: var(--archi-stroke-danger);
+
+  /* Radii */
+  --radius-xs: var(--archi-rounded-xs);
+  --radius-sm: var(--archi-rounded-sm);
+  --radius-md: var(--archi-rounded-md);
+  --radius-lg: var(--archi-rounded-l);
+  --radius-xl: var(--archi-rounded-xl);
+  --radius-2xl: var(--archi-rounded-2-xl);
+  --radius-full: var(--archi-rounded-full);
+
+  /* Shadows */
+  --shadow-archi-sm: var(--archi-effect-shadow-sm);
+  --shadow-archi-md: var(--archi-effect-shadow-md);
+  --shadow-archi-lg: var(--archi-effect-shadow-lg);
+}
+
+@layer base {
+  html {
+    font-family: var(--archi-font-family-plus-jakarta-sans);
+    background-color: var(--archi-background-neutral-fainted);
+    color: var(--archi-content-text-body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :where(a:any-link, button, input, select, summary):focus-visible {
+    outline: 3px solid var(--archi-stroke-brand);
+    outline-offset: 2px;
+  }
+}
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+@media (forced-colors: active) {
+  .archi-avatar-frame,
+  .archi-avatar-dot,
+  .archi-banner {
+    forced-color-adjust: none;
+    border: 1px solid CanvasText;
+  }
+
+  .archi-icon {
+    forced-color-adjust: none;
+    background-color: CanvasText !important;
+  }
+}

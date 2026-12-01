@@ -1,0 +1,352 @@
+/* ============================================================================
+ * Archi Foundation Design System Tokens
+ * Auto-extracted from Figma: Archi Foundation (fileKey: NxSpPdHkskaiqAJ9ZvclUh)
+ * ============================================================================ */
+
+:root {
+  /* --- Primitives: Colors, Spacing, Typography, Radii --- */
+  --archi-color-brand-50: #ebffff; /* Brand/50 */
+  --archi-color-brand-100: #cdfdff; /* Brand/100 */
+  --archi-color-brand-200: #a1f8ff; /* Brand/200 */
+  --archi-color-brand-300: #60f1ff; /* Brand/300 */
+  --archi-color-brand-400: #18dff8; /* Brand/400 */
+  --archi-color-brand-500: #00c2de; /* Brand/500 */
+  --archi-color-brand-600: #00a1c2; /* Brand/600 */
+  --archi-color-brand-700: #087a96; /* Brand/700 */
+  --archi-color-brand-800: #10637a; /* Brand/800 */
+  --archi-color-brand-900: #125267; /* Brand/900 */
+  --archi-color-brand-1000: #053647; /* Brand/1000 */
+  --archi-color-accent-brand-50: #fffbec; /* Accent-Brand/50 */
+  --archi-color-accent-brand-100: #fff5d3; /* Accent-Brand/100 */
+  --archi-color-accent-brand-200: #ffe8a5; /* Accent-Brand/200 */
+  --archi-color-accent-brand-300: #ffd66d; /* Accent-Brand/300 */
+  --archi-color-accent-brand-400: #ffb832; /* Accent-Brand/400 */
+  --archi-color-accent-brand-500: #ffa00a; /* Accent-Brand/500 */
+  --archi-color-accent-brand-600: #ff8800; /* Accent-Brand/600 */
+  --archi-color-accent-brand-700: #cc6402; /* Accent-Brand/700 */
+  --archi-color-accent-brand-800: #a14d0b; /* Accent-Brand/800 */
+  --archi-color-accent-brand-900: #82410c; /* Accent-Brand/900 */
+  --archi-color-accent-brand-1000: #461f04; /* Accent-Brand/1000 */
+  --archi-color-accent-brand-2-50: #f9fcea; /* Accent-Brand 2/50 */
+  --archi-color-accent-brand-2-100: #f0f8c9; /* Accent-Brand 2/100 */
+  --archi-color-accent-brand-2-200: #e5f296; /* Accent-Brand 2/200 */
+  --archi-color-accent-brand-2-300: #e0ed71; /* Accent-Brand 2/300 */
+  --archi-color-accent-brand-2-400: #d6e22d; /* Accent-Brand 2/400 */
+  --archi-color-accent-brand-2-500: #ced220; /* Accent-Brand 2/500 */
+  --archi-color-accent-brand-2-600: #b5ac19; /* Accent-Brand 2/600 */
+  --archi-color-accent-brand-2-700: #917f17; /* Accent-Brand 2/700 */
+  --archi-color-accent-brand-2-800: #79651a; /* Accent-Brand 2/800 */
+  --archi-color-accent-brand-2-900: #67541c; /* Accent-Brand 2/900 */
+  --archi-color-accent-brand-2-1000: #3c2e0c; /* Accent-Brand 2/1000 */
+  --archi-color-accent-brand-3-50: #f2fbfa; /* Accent-Brand 3/50 */
+  --archi-color-accent-brand-3-100: #d3f4f2; /* Accent-Brand 3/100 */
+  --archi-color-accent-brand-3-200: #a7e8e4; /* Accent-Brand 3/200 */
+  --archi-color-accent-brand-3-300: #6fd3d1; /* Accent-Brand 3/300 */
+  --archi-color-accent-brand-3-400: #47b8ba; /* Accent-Brand 3/400 */
+  --archi-color-accent-brand-3-500: #2d9c9f; /* Accent-Brand 3/500 */
+  --archi-color-accent-brand-3-600: #227a7f; /* Accent-Brand 3/600 */
+  --archi-color-accent-brand-3-700: #1f6166; /* Accent-Brand 3/700 */
+  --archi-color-accent-brand-3-800: #1d4e52; /* Accent-Brand 3/800 */
+  --archi-color-accent-brand-3-900: #1c4245; /* Accent-Brand 3/900 */
+  --archi-color-accent-brand-3-1000: #0b2428; /* Accent-Brand 3/1000 */
+  --archi-color-accent-brand-4-50: #fdf4ff; /* Accent-Brand 4/50 */
+  --archi-color-accent-brand-4-100: #fae9fe; /* Accent-Brand 4/100 */
+  --archi-color-accent-brand-4-200: #f5d1fd; /* Accent-Brand 4/200 */
+  --archi-color-accent-brand-4-300: #f0acfa; /* Accent-Brand 4/300 */
+  --archi-color-accent-brand-4-400: #e87cf6; /* Accent-Brand 4/400 */
+  --archi-color-accent-brand-4-500: #d94aeb; /* Accent-Brand 4/500 */
+  --archi-color-accent-brand-4-600: #c02acf; /* Accent-Brand 4/600 */
+  --archi-color-accent-brand-4-700: #a220ab; /* Accent-Brand 4/700 */
+  --archi-color-accent-brand-4-800: #861c8c; /* Accent-Brand 4/800 */
+  --archi-color-accent-brand-4-900: #701c73; /* Accent-Brand 4/900 */
+  --archi-color-accent-brand-4-1000: #49064c; /* Accent-Brand 4/1000 */
+  --archi-color-base-white: #ffffff; /* Base/White */
+  --archi-color-base-black: #000000; /* Base/Black */
+  --archi-color-neutral-50: #f6f6f6; /* Neutral/50 */
+  --archi-color-neutral-100: #e7e7e7; /* Neutral/100 */
+  --archi-color-neutral-200: #d1d1d1; /* Neutral/200 */
+  --archi-color-neutral-300: #b0b0b0; /* Neutral/300 */
+  --archi-color-neutral-400: #888888; /* Neutral/400 */
+  --archi-color-neutral-500: #6d6d6d; /* Neutral/500 */
+  --archi-color-neutral-600: #5d5d5d; /* Neutral/600 */
+  --archi-color-neutral-700: #4f4f4f; /* Neutral/700 */
+  --archi-color-neutral-800: #454545; /* Neutral/800 */
+  --archi-color-neutral-900: #393939; /* Neutral/900 */
+  --archi-color-neutral-1000: #262626; /* Neutral/1000 */
+  --archi-color-informative-50: #ebf8ff; /* Informative/50 */
+  --archi-color-informative-100: #d1efff; /* Informative/100 */
+  --archi-color-informative-200: #a6e0ff; /* Informative/200 */
+  --archi-color-informative-300: #89d1ff; /* Informative/300 */
+  --archi-color-informative-400: #4db1ff; /* Informative/400 */
+  --archi-color-informative-500: #1b90ff; /* Informative/500 */
+  --archi-color-informative-600: #0070f2; /* Informative/600 */
+  --archi-color-informative-700: #0057d2; /* Informative/700 */
+  --archi-color-informative-800: #0040b0; /* Informative/800 */
+  --archi-color-informative-900: #002a86; /* Informative/900 */
+  --archi-color-informative-1000: #00144a; /* Informative/1000 */
+  --archi-color-positive-50: #e8ffe9; /* Positive/50 */
+  --archi-color-positive-100: #d7ffdb; /* Positive/100 */
+  --archi-color-positive-200: #a6ffb0; /* Positive/200 */
+  --archi-color-positive-300: #76ff84; /* Positive/300 */
+  --archi-color-positive-400: #2ee542; /* Positive/400 */
+  --archi-color-positive-500: #14cc28; /* Positive/500 */
+  --archi-color-positive-600: #00aa13; /* Positive/600 */
+  --archi-color-positive-700: #049115; /* Positive/700 */
+  --archi-color-positive-800: #068016; /* Positive/800 */
+  --archi-color-positive-900: #0a5d16; /* Positive/900 */
+  --archi-color-positive-1000: #003408; /* Positive/1000 */
+  --archi-color-warning-50: #fff8d6; /* Warning/50 */
+  --archi-color-warning-100: #fff3b8; /* Warning/100 */
+  --archi-color-warning-200: #ffdf72; /* Warning/200 */
+  --archi-color-warning-300: #ffc933; /* Warning/300 */
+  --archi-color-warning-400: #ffb300; /* Warning/400 */
+  --archi-color-warning-500: #e76500; /* Warning/500 */
+  --archi-color-warning-600: #c35500; /* Warning/600 */
+  --archi-color-warning-700: #a93e00; /* Warning/700 */
+  --archi-color-warning-800: #8d2a00; /* Warning/800 */
+  --archi-color-warning-900: #6d1900; /* Warning/900 */
+  --archi-color-warning-1000: #450b00; /* Warning/1000 */
+  --archi-color-danger-50: #ffeaf4; /* Danger/50 */
+  --archi-color-danger-100: #feeaea; /* Danger/100 */
+  --archi-color-danger-200: #fee2e2; /* Danger/200 */
+  --archi-color-danger-300: #fecaca; /* Danger/300 */
+  --archi-color-danger-400: #fca5a5; /* Danger/400 */
+  --archi-color-danger-500: #f87171; /* Danger/500 */
+  --archi-color-danger-600: #ee3939; /* Danger/600 */
+  --archi-color-danger-700: #dc2626; /* Danger/700 */
+  --archi-color-danger-800: #b91c1c; /* Danger/800 */
+  --archi-color-danger-900: #991b1b; /* Danger/900 */
+  --archi-color-danger-1000: #450a0a; /* Danger/1000 */
+  --archi-color-accent-systems-50: #f6f5fd; /* Accent systems/50 */
+  --archi-color-accent-systems-100: #efedfa; /* Accent systems/100 */
+  --archi-color-accent-systems-200: #e0def6; /* Accent systems/200 */
+  --archi-color-accent-systems-300: #c8c3ef; /* Accent systems/300 */
+  --archi-color-accent-systems-400: #aca1e4; /* Accent systems/400 */
+  --archi-color-accent-systems-500: #8f7bd7; /* Accent systems/500 */
+  --archi-color-accent-systems-600: #7a5bc8; /* Accent systems/600 */
+  --archi-color-accent-systems-700: #6c4cb5; /* Accent systems/700 */
+  --archi-color-accent-systems-800: #5a3f98; /* Accent systems/800 */
+  --archi-color-accent-systems-900: #4b357d; /* Accent systems/900 */
+  --archi-color-accent-systems-1000: #2f2154; /* Accent systems/1000 */
+  --archi-primitive-space-25: 4px; /* Space/25 */
+  --archi-primitive-space-50: 8px; /* Space/50 */
+  --archi-primitive-space-75: 12px; /* Space/75 */
+  --archi-primitive-space-100: 16px; /* Space/100 */
+  --archi-primitive-space-125: 20px; /* Space/125 */
+  --archi-primitive-space-150: 24px; /* Space/150 */
+  --archi-primitive-space-200: 32px; /* Space/200 */
+  --archi-primitive-space-250: 40px; /* Space/250 */
+  --archi-primitive-space-300: 48px; /* Space/300 */
+  --archi-primitive-font-size-80: 10px; /* Typography/Font-Size/80 */
+  --archi-primitive-font-size-90: 12px; /* Typography/Font-Size/90 */
+  --archi-primitive-font-size-100: 14px; /* Typography/Font-Size/100 */
+  --archi-primitive-font-size-110: 16px; /* Typography/Font-Size/110 */
+  --archi-primitive-font-size-140: 24px; /* Typography/Font-Size/140 */
+  --archi-primitive-font-size-180: 32px; /* Typography/Font-Size/180 */
+  --archi-primitive-font-size-220: 40px; /* Typography/Font-Size/220 */
+  --archi-primitive-font-size-240: 48px; /* Typography/Font-Size/240 */
+  --archi-primitive-font-size-320: 64px; /* Typography/Font-Size/320 */
+  --archi-primitive-line-height-80: 12px; /* Typography/Line-Height/80 */
+  --archi-primitive-line-height-90: 14px; /* Typography/Line-Height/90 */
+  --archi-primitive-line-height-100: 16px; /* Typography/Line-Height/100 */
+  --archi-primitive-line-height-110: 20px; /* Typography/Line-Height/110 */
+  --archi-primitive-line-height-140: 24px; /* Typography/Line-Height/140 */
+  --archi-primitive-line-height-180: 32px; /* Typography/Line-Height/180 */
+  --archi-primitive-line-height-220: 40px; /* Typography/Line-Height/220 */
+  --archi-primitive-line-height-240: 48px; /* Typography/Line-Height/240 */
+  --archi-primitive-line-height-360: 56px; /* Typography/Line-Height/360 */
+  --archi-font-family-plus-jakarta-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif; /* Family/Plus Jakarta Sans */
+  --archi-font-weight-reguler: 400; /* Weight/Reguler (Reguler) */
+  --archi-font-weight-semi-bold: 600; /* Weight/Semi Bold (Semi Bold) */
+  --archi-font-weight-action: 500; /* Weight/Action (Medium) */
+  --archi-font-weight-bold: 700; /* Weight/Bold (Bold) */
+  --archi-primitive-rounded-50: 0px; /* Rounded/50 */
+  --archi-primitive-rounded-100: 2px; /* Rounded/100 */
+  --archi-primitive-rounded-125: 4px; /* Rounded/125 */
+  --archi-primitive-rounded-150: 6px; /* Rounded/150 */
+  --archi-primitive-rounded-200: 8px; /* Rounded/200 */
+  --archi-primitive-rounded-250: 12px; /* Rounded/250 */
+  --archi-primitive-rounded-300: 16px; /* Rounded/300 */
+  --archi-primitive-rounded-350: 24px; /* Rounded/350 */
+  --archi-primitive-rounded-999: 999px; /* Rounded/999 */
+  --archi-primitive-line-height-420: 64px; /* Typography/Line-Height/420 */
+  --archi-primitive-space-40: 6px; /* Space/40 */
+  --archi-primitive-space-65: 10px; /* Space/65 */
+  --archi-primitive-space-90: 14px; /* Space/90 */
+  --archi-scrim: rgba(57, 57, 57, 0.72); /* Scrim */
+  --archi-primitive-font-size-120: 18px; /* Typography/Font-Size/120 */
+
+  /* --- Semantic Aliases: Surface, Content, Action, Stroke, Viewport --- */
+  --archi-rounded-xs: var(--archi-primitive-rounded-50); /* Rounded/Xs -> 0px */
+  --archi-rounded-sm: var(--archi-primitive-rounded-100); /* Rounded/Sm -> 2px */
+  --archi-rounded-md: var(--archi-primitive-rounded-125); /* Rounded/Md -> 4px */
+  --archi-rounded-l: var(--archi-primitive-rounded-150); /* Rounded/L -> 6px */
+  --archi-rounded-xl: var(--archi-primitive-rounded-200); /* Rounded/XL -> 8px */
+  --archi-rounded-2-xl: var(--archi-primitive-rounded-250); /* Rounded/2 XL -> 12px */
+  --archi-rounded-full: var(--archi-primitive-rounded-999); /* Rounded/Full -> 999px */
+  --archi-space-xs: var(--archi-primitive-space-25); /* Space/Xs -> 4px */
+  --archi-space-sm: var(--archi-primitive-space-40); /* Space/Sm -> 6px */
+  --archi-space-md: var(--archi-primitive-space-50); /* Space/Md -> 8px */
+  --archi-space-l: var(--archi-primitive-space-65); /* Space/L -> 10px */
+  --archi-space-xl: var(--archi-primitive-space-75); /* Space/XL -> 12px */
+  --archi-space-2-xl: var(--archi-primitive-space-90); /* Space/2 XL -> 14px */
+  --archi-space-3-xl: var(--archi-primitive-space-100); /* Space/3 XL -> 16px */
+  --archi-space-4-xl: var(--archi-primitive-space-150); /* Space/4 XL -> 24px */
+  --archi-space-super-xl: var(--archi-primitive-space-200); /* Space/Super XL -> 32px */
+  --archi-padding-xs: var(--archi-primitive-space-25); /* Padding/Xs -> 4px */
+  --archi-padding-sm: var(--archi-primitive-space-40); /* Padding/Sm -> 6px */
+  --archi-padding-md: var(--archi-primitive-space-50); /* Padding/Md -> 8px */
+  --archi-padding-l: var(--archi-primitive-space-65); /* Padding/L -> 10px */
+  --archi-padding-xl: var(--archi-primitive-space-75); /* Padding/XL -> 12px */
+  --archi-padding-2-xl: var(--archi-primitive-space-90); /* Padding/2 XL -> 14px */
+  --archi-padding-3-xl: var(--archi-primitive-space-100); /* Padding/3 XL -> 16px */
+  --archi-padding-4-xl: var(--archi-primitive-space-150); /* Padding/4 XL -> 24px */
+  --archi-padding-super-xl: var(--archi-primitive-space-200); /* Padding/Super XL -> 32px */
+  --archi-text-heading-xsm: var(--archi-primitive-font-size-120); /* Typography/Font Size/Heading/Xsm -> 18px */
+  --archi-text-heading-md: var(--archi-primitive-font-size-180); /* Typography/Font Size/Heading/Md -> 32px */
+  --archi-text-heading-l: var(--archi-primitive-font-size-220); /* Typography/Font Size/Heading/L -> 40px */
+  --archi-text-heading-xl: var(--archi-primitive-font-size-220); /* Typography/Font Size/Heading/XL -> 40px */
+  --archi-text-heading-2-xl: var(--archi-primitive-font-size-240); /* Typography/Font Size/Heading/2 XL -> 48px */
+  --archi-text-body-xs: var(--archi-primitive-font-size-80); /* Typography/Font Size/Body/Xs -> 10px */
+  --archi-text-body-md: var(--archi-primitive-font-size-100); /* Typography/Font Size/Body/Md -> 14px */
+  --archi-text-body-l: var(--archi-primitive-font-size-110); /* Typography/Font Size/Body/L -> 16px */
+  --archi-text-body-sm: var(--archi-primitive-font-size-90); /* Typography/Font Size/Body/Sm -> 12px */
+  --archi-text-caption-xs: var(--archi-primitive-font-size-80); /* Typography/Font Size/Caption/Xs -> 10px */
+  --archi-text-overline-xs: var(--archi-primitive-font-size-80); /* Typography/Font Size/Overline/Xs -> 10px */
+  --archi-leading-heading-sm: var(--archi-primitive-line-height-220); /* Typography/Line Height/Heading/Sm -> 40px */
+  --archi-leading-heading-md: var(--archi-primitive-line-height-240); /* Typography/Line Height/Heading/Md -> 48px */
+  --archi-leading-heading-l: var(--archi-primitive-line-height-360); /* Typography/Line Height/Heading/L -> 56px */
+  --archi-leading-body-xs: var(--archi-primitive-line-height-90); /* Typography/Line Height/Body/Xs -> 14px */
+  --archi-leading-body-sm: var(--archi-primitive-line-height-100); /* Typography/Line Height/Body/Sm -> 16px */
+  --archi-leading-body-md: var(--archi-primitive-line-height-110); /* Typography/Line Height/Body/Md -> 20px */
+  --archi-leading-body-l: var(--archi-primitive-line-height-140); /* Typography/Line Height/Body/L -> 24px */
+  --archi-leading-caption-xs: var(--archi-primitive-line-height-80); /* Typography/Line Height/Caption/Xs -> 12px */
+  --archi-leading-overline-xs: var(--archi-primitive-line-height-80); /* Typography/Line Height/Overline/Xs -> 12px */
+  --archi-typography-size-screen-screen-size: 360px; /* Typography/Size/Screen/Screen-Size */
+  --archi-leading-heading-xl: var(--archi-primitive-line-height-420); /* Typography/Line Height/Heading/XL -> 64px */
+  --archi-space-super-2-xl: var(--archi-primitive-space-250); /* Space/Super 2 XL -> 40px */
+  --archi-space-max-xl: var(--archi-primitive-space-300); /* Space/Max XL -> 48px */
+  --archi-padding-max-xl: var(--archi-primitive-space-300); /* Padding/Max XL -> 48px */
+  --archi-padding-super-2-xl: var(--archi-primitive-space-250); /* Padding/Super 2 XL -> 40px */
+  --archi-text-heading-sm: var(--archi-primitive-font-size-140); /* Typography/Font Size/Heading/Sm -> 24px */
+  --archi-background-default: var(--archi-color-base-white); /* Background/Default -> Base/White (#ffffff) */
+  --archi-background-neutral-strong: var(--archi-color-neutral-1000); /* Background/Neutral-Strong -> Neutral/1000 (#262626) */
+  --archi-background-neutral-subtle: var(--archi-color-neutral-200); /* Background/Neutral-Subtle -> Neutral/200 (#d1d1d1) */
+  --archi-background-neutral-muted: var(--archi-color-neutral-100); /* Background/Neutral-Muted -> Neutral/100 (#e7e7e7) */
+  --archi-background-neutral-fainted: var(--archi-color-neutral-50); /* Background/Neutral-Fainted -> Neutral/50 (#f6f6f6) */
+  --archi-background-brand-strong: var(--archi-color-brand-600); /* Background/Brand-Strong -> Brand/600 (#00a1c2) */
+  --archi-background-brand-muted: var(--archi-color-brand-50); /* Background/Brand-Muted -> Brand/50 (#ebffff) */
+  --archi-background-positive-strong: var(--archi-color-positive-600); /* Background/Positive-Strong -> Positive/600 (#00aa13) */
+  --archi-background-positive-muted: var(--archi-color-positive-50); /* Background/Positive-Muted -> Positive/50 (#e8ffe9) */
+  --archi-background-warning-strong: var(--archi-color-warning-600); /* Background/Warning-Strong -> Warning/600 (#c35500) */
+  --archi-background-accent-muted: var(--archi-color-accent-brand-4-50); /* Background/Accent-Muted -> Accent-Brand 4/50 (#fdf4ff) */
+  --archi-background-danger-strong: var(--archi-color-danger-600); /* Background/Danger-Strong -> Danger/600 (#ee3939) */
+  --archi-background-danger-muted: var(--archi-color-danger-50); /* Background/Danger-Muted -> Danger/50 (#ffeaf4) */
+  --archi-background-informative-strong: var(--archi-color-informative-600); /* Background/Informative-Strong -> Informative/600 (#0070f2) */
+  --archi-background-informative-muted: var(--archi-color-informative-50); /* Background/Informative-Muted -> Informative/50 (#ebf8ff) */
+  --archi-background-warning-muted: var(--archi-color-warning-50); /* Background/Warning-Muted -> Warning/50 (#fff8d6) */
+  --archi-background-accent1-strong: var(--archi-color-accent-brand-500); /* Background/Accent1-Strong -> Accent-Brand/500 (#ffa00a) */
+  --archi-background-accent1-muted: var(--archi-color-accent-brand-50); /* Background/Accent1-Muted -> Accent-Brand/50 (#fffbec) */
+  --archi-background-accent2-strong: var(--archi-color-accent-brand-2-600); /* Background/Accent2-Strong -> Accent-Brand 2/600 (#b5ac19) */
+  --archi-background-accent2-muted: var(--archi-color-accent-brand-2-50); /* Background/Accent2-Muted -> Accent-Brand 2/50 (#f9fcea) */
+  --archi-background-accent3-strong: var(--archi-color-accent-brand-3-600); /* Background/Accent3-Strong -> Accent-Brand 3/600 (#227a7f) */
+  --archi-background-accent3-muted: var(--archi-color-accent-brand-3-50); /* Background/Accent3-Muted -> Accent-Brand 3/50 (#f2fbfa) */
+  --archi-background-accent4-strong: var(--archi-color-accent-brand-4-600); /* Background/Accent4-Strong -> Accent-Brand 4/600 (#c02acf) */
+  --archi-content-text-title: var(--archi-color-neutral-900); /* Content/Text/Title -> Neutral/900 (#393939) */
+  --archi-content-text-body: var(--archi-color-neutral-700); /* Content/Text/Body -> Neutral/700 (#4f4f4f) */
+  --archi-content-text-caption: var(--archi-color-neutral-300); /* Content/Text/Caption -> Neutral/300 (#b0b0b0) */
+  --archi-content-text-disable: var(--archi-color-neutral-200); /* Content/Text/Disable -> Neutral/200 (#d1d1d1) */
+  --archi-content-text-body-subtle: var(--archi-color-neutral-200); /* Content/Text/Body-Subtle -> Neutral/200 (#d1d1d1) */
+  --archi-content-text-body-invert: var(--archi-color-base-white); /* Content/Text/Body-Invert -> Base/White (#ffffff) */
+  --archi-content-text-brand: var(--archi-color-brand-600); /* Content/Text/Brand -> Brand/600 (#00a1c2) */
+  --archi-content-text-brand-strong: var(--archi-color-brand-700); /* Content/Text/Brand-Strong -> Brand/700 (#087a96) */
+  --archi-content-text-positive: var(--archi-color-positive-600); /* Content/Text/Positive -> Positive/600 (#00aa13) */
+  --archi-content-text-warning: var(--archi-color-warning-500); /* Content/Text/Warning -> Warning/500 (#e76500) */
+  --archi-content-text-danger: var(--archi-color-danger-600); /* Content/Text/Danger -> Danger/600 (#ee3939) */
+  --archi-content-text-informative: var(--archi-color-informative-600); /* Content/Text/Informative -> Informative/600 (#0070f2) */
+  --archi-content-text-accent1: var(--archi-color-accent-brand-600); /* Content/Text/Accent1 -> Accent-Brand/600 (#ff8800) */
+  --archi-content-text-accent2: var(--archi-color-accent-brand-2-600); /* Content/Text/Accent2 -> Accent-Brand 2/600 (#b5ac19) */
+  --archi-content-text-accent3: var(--archi-color-accent-brand-3-600); /* Content/Text/Accent3 -> Accent-Brand 3/600 (#227a7f) */
+  --archi-content-text-accent4: var(--archi-color-accent-brand-4-600); /* Content/Text/Accent4 -> Accent-Brand 4/600 (#c02acf) */
+  --archi-content-icon-title: var(--archi-color-neutral-900); /* Content/Icon/Title -> Neutral/900 (#393939) */
+  --archi-content-icon-body: var(--archi-color-neutral-700); /* Content/Icon/Body -> Neutral/700 (#4f4f4f) */
+  --archi-content-icon-caption: var(--archi-color-neutral-300); /* Content/Icon/Caption -> Neutral/300 (#b0b0b0) */
+  --archi-content-icon-disable: var(--archi-color-neutral-200); /* Content/Icon/Disable -> Neutral/200 (#d1d1d1) */
+  --archi-content-icon-body-invert: var(--archi-color-base-white); /* Content/Icon/Body-Invert -> Base/White (#ffffff) */
+  --archi-content-icon-brand: var(--archi-color-brand-600); /* Content/Icon/Brand -> Brand/600 (#00a1c2) */
+  --archi-content-icon-positive: var(--archi-color-positive-600); /* Content/Icon/Positive -> Positive/600 (#00aa13) */
+  --archi-content-icon-warning: var(--archi-color-warning-500); /* Content/Icon/Warning -> Warning/500 (#e76500) */
+  --archi-content-icon-danger: var(--archi-color-danger-600); /* Content/Icon/Danger -> Danger/600 (#ee3939) */
+  --archi-content-icon-informative: var(--archi-color-informative-600); /* Content/Icon/Informative -> Informative/600 (#0070f2) */
+  --archi-content-icon-accent1: var(--archi-color-accent-brand-600); /* Content/Icon/Accent1 -> Accent-Brand/600 (#ff8800) */
+  --archi-content-icon-accent2: var(--archi-color-accent-brand-2-600); /* Content/Icon/Accent2 -> Accent-Brand 2/600 (#b5ac19) */
+  --archi-content-icon-accent3: var(--archi-color-accent-brand-3-600); /* Content/Icon/Accent3 -> Accent-Brand 3/600 (#227a7f) */
+  --archi-content-icon-accent4: var(--archi-color-accent-brand-4-600); /* Content/Icon/Accent4 -> Accent-Brand 4/600 (#c02acf) */
+  --archi-action-primary-normal: var(--archi-color-brand-600); /* Action/Primary/Normal -> Brand/600 (#00a1c2) */
+  --archi-action-accent-normal-subtle: var(--archi-color-base-white); /* Action/Accent/Normal-Subtle -> Base/White (#ffffff) */
+  --archi-action-accent-accent1: var(--archi-color-accent-brand-600); /* Action/Accent/Accent1 -> Accent-Brand/600 (#ff8800) */
+  --archi-action-accent-accent2: var(--archi-color-accent-brand-2-500); /* Action/Accent/Accent2 -> Accent-Brand 2/500 (#ced220) */
+  --archi-action-accent-accent3: var(--archi-color-accent-brand-3-600); /* Action/Accent/Accent3 -> Accent-Brand 3/600 (#227a7f) */
+  --archi-action-accent-accent4: var(--archi-color-accent-brand-4-600); /* Action/Accent/Accent4 -> Accent-Brand 4/600 (#c02acf) */
+  --archi-action-primary-normal-subtle: var(--archi-color-base-white); /* Action/Primary/Normal-Subtle -> Base/White (#ffffff) */
+  --archi-action-neutral-normal: var(--archi-color-neutral-800); /* Action/Neutral/Normal -> Neutral/800 (#454545) */
+  --archi-action-neutral-normal-subtle: var(--archi-color-base-white); /* Action/Neutral/Normal-Subtle -> Base/White (#ffffff) */
+  --archi-action-danger-normal: var(--archi-color-danger-600); /* Action/Danger/Normal -> Danger/600 (#ee3939) */
+  --archi-action-danger-normal-subtle: var(--archi-color-base-white); /* Action/Danger/Normal-Subtle -> Base/White (#ffffff) */
+  --archi-action-disable-normal: var(--archi-color-neutral-200); /* Action/Disable/Normal -> Neutral/200 (#d1d1d1) */
+  --archi-action-disable-normal-subtle: var(--archi-color-neutral-50); /* Action/Disable/Normal-Subtle -> Neutral/50 (#f6f6f6) */
+  --archi-stroke-neutral: var(--archi-color-neutral-100); /* Stroke/Neutral -> Neutral/100 (#e7e7e7) */
+  --archi-stroke-neutral-strong: var(--archi-color-neutral-200); /* Stroke/Neutral-Strong -> Neutral/200 (#d1d1d1) */
+  --archi-stroke-brand-strong: var(--archi-color-brand-700); /* Stroke/Brand-Strong -> Brand/700 (#087a96) */
+  --archi-stroke-positive-strong: var(--archi-color-positive-700); /* Stroke/Positive-Strong -> Positive/700 (#049115) */
+  --archi-stroke-positive: var(--archi-color-positive-600); /* Stroke/Positive -> Positive/600 (#00aa13) */
+  --archi-stroke-warning-strong: var(--archi-color-warning-700); /* Stroke/Warning-Strong -> Warning/700 (#a93e00) */
+  --archi-stroke-warning: var(--archi-color-warning-500); /* Stroke/Warning -> Warning/500 (#e76500) */
+  --archi-stroke-danger-strong: var(--archi-color-danger-700); /* Stroke/Danger-Strong -> Danger/700 (#dc2626) */
+  --archi-stroke-danger: var(--archi-color-danger-600); /* Stroke/Danger -> Danger/600 (#ee3939) */
+  --archi-stroke-informative-strong: var(--archi-color-informative-700); /* Stroke/Informative-Strong -> Informative/700 (#0057d2) */
+  --archi-stroke-informative: var(--archi-color-informative-600); /* Stroke/Informative -> Informative/600 (#0070f2) */
+  --archi-stroke-accent1-strong: var(--archi-color-accent-brand-700); /* Stroke/Accent1-Strong -> Accent-Brand/700 (#cc6402) */
+  --archi-stroke-accent1: var(--archi-color-accent-brand-500); /* Stroke/Accent1 -> Accent-Brand/500 (#ffa00a) */
+  --archi-stroke-accent2-strong: var(--archi-color-accent-brand-2-700); /* Stroke/Accent2-Strong -> Accent-Brand 2/700 (#917f17) */
+  --archi-stroke-accent2: var(--archi-color-accent-brand-2-600); /* Stroke/Accent2 -> Accent-Brand 2/600 (#b5ac19) */
+  --archi-stroke-accent3-strong: var(--archi-color-accent-brand-3-700); /* Stroke/Accent3-Strong -> Accent-Brand 3/700 (#1f6166) */
+  --archi-stroke-accent3: var(--archi-color-accent-brand-3-600); /* Stroke/Accent3 -> Accent-Brand 3/600 (#227a7f) */
+  --archi-stroke-accent4-strong: var(--archi-color-accent-brand-4-700); /* Stroke/Accent4-Strong -> Accent-Brand 4/700 (#a220ab) */
+  --archi-stroke-accent: var(--archi-color-accent-brand-4-600); /* Stroke/Accent -> Accent-Brand 4/600 (#c02acf) */
+  --archi-stroke-brand: var(--archi-color-brand-600); /* Stroke/Brand -> Brand/600 (#00a1c2) */
+  --archi-action-warning-normal: var(--archi-color-warning-500); /* Action/Warning/Normal -> Warning/500 (#e76500) */
+  --archi-action-warning-normal-subtle: var(--archi-color-base-white); /* Action/Warning/Normal-Subtle -> Base/White (#ffffff) */
+  --archi-action-primary-hover-subtle: var(--archi-color-brand-50); /* Action/Primary/Hover-Subtle -> Brand/50 (#ebffff) */
+  --archi-action-accent-accent1-hover: var(--archi-color-accent-brand-700); /* Action/Accent/Accent1-Hover -> Accent-Brand/700 (#cc6402) */
+  --archi-action-accent-accent2-hover: var(--archi-color-accent-brand-2-600); /* Action/Accent/Accent2-Hover -> Accent-Brand 2/600 (#b5ac19) */
+  --archi-action-accent-accent3-hover: var(--archi-color-accent-brand-3-700); /* Action/Accent/Accent3-Hover -> Accent-Brand 3/700 (#1f6166) */
+  --archi-action-accent-accent4-hover: var(--archi-color-accent-brand-4-700); /* Action/Accent/Accent4-Hover -> Accent-Brand 4/700 (#a220ab) */
+  --archi-action-accent-accent1-hover-subtle: var(--archi-color-accent-brand-100); /* Action/Accent/Accent1-Hover-subtle -> Accent-Brand/100 (#fff5d3) */
+  --archi-action-danger-negative-hover: var(--archi-color-danger-700); /* Action/Danger/Negative-Hover -> Danger/700 (#dc2626) */
+  --archi-action-danger-negative-hover-subtle: var(--archi-color-danger-100); /* Action/Danger/Negative-Hover-Subtle -> Danger/100 (#feeaea) */
+  --archi-stroke-danger-muted: var(--archi-color-danger-400); /* Stroke/Danger-muted -> Danger/400 (#fca5a5) */
+  --archi-action-neutral-normal-hover: var(--archi-color-neutral-900); /* Action/Neutral/Normal-Hover -> Neutral/900 (#393939) */
+  --archi-action-neutral-normal-hover-subtle: var(--archi-color-neutral-50); /* Action/Neutral/Normal-Hover-Subtle -> Neutral/50 (#f6f6f6) */
+  --archi-action-primary-hover: var(--archi-color-brand-700); /* Action/Primary/Hover -> Brand/700 (#087a96) */
+
+  /* --- Styles: Gradients & Effects --- */
+  --archi-gradient-color-gradient-brand: linear-gradient(180deg, #00a1c2 0%, #087a96 100%); /* Gradient Color/Gradient Brand */
+  --archi-gradient-color-gradient-accent-brand-1: linear-gradient(180deg, #ffa00a 0%, #cc6402 100%); /* Gradient Color/Gradient Accent Brand 1 */
+  --archi-gradient-color-gradient-accent-brand-2: linear-gradient(180deg, #ced220 0%, #917f17 100%); /* Gradient Color/Gradient Accent Brand 2 */
+  --archi-gradient-color-gradient-accent-brand-3: linear-gradient(180deg, #2d9c9f 0%, #1f6166 100%); /* Gradient Color/Gradient Accent Brand 3 */
+  --archi-gradient-color-gradient-accent-brand-4: linear-gradient(180deg, #d94aeb 0%, #a220ab 100%); /* Gradient Color/Gradient Accent Brand 4 */
+  --archi-effect-shadow-sm: 0px 2px 5px -1px rgba(0, 9, 28, 0.06), 0px 1px 2px 0px rgba(0, 9, 28, 0.04); /* Shadow Sm */
+  --archi-effect-shadow-md: 0px 6px 12px -2px rgba(0, 14, 44, 0.08), 0px 2px 6px 0px rgba(0, 21, 68, 0.06); /* Shadow Md */
+  --archi-effect-shadow-lg: 0px 12px 24px -4px rgba(0, 14, 44, 0.1), 0px 4px 4px 0px rgba(0, 14, 44, 0.08); /* Shadow Lg */
+  --archi-effect-button-box-shadow-hover: inset 0px 2px 1px 0px #10637a, inset 2px 0px 1px 0px #10637a, inset -2px 0px 1px 0px #10637a; /* Button/box-shadow/Hover */
+  --archi-effect-scrim: blur(8px); /* Scrim */
+
+  /* --- Figma Code-Gen Compatibility Aliases --- */
+  --rounded\/full: var(--archi-rounded-full);
+  --rounded\/l: var(--archi-rounded-l);
+  --rounded\/xl: var(--archi-rounded-xl);
+  --rounded\/2-xl: var(--archi-rounded-2-xl);
+  --background\/neutral-fainted: var(--archi-background-neutral-fainted);
+  --stroke\/neutral-strong: var(--archi-stroke-neutral-strong);
+}

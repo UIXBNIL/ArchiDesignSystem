@@ -1,0 +1,40 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as AvatarStories from './Avatar.stories';
+
+<Meta of={AvatarStories} />
+
+<Title>Avatar</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+Avatar bisa digunakan sebagai profile display dalam web dan app. Terdapat 2 style secara garis besar: **Formal** (ukuran `xl` – `xs` dengan bentuk `circle`, `square`, dan `landscape`) serta **Casual** (tier angka `96` – `24` px dengan tipe `photo` / `default` dan indikator `online` opsional).
+
+> *Avatars can be used as display profiles in web and apps. Generally, they come in two styles: casual and formal.*
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Behavior &amp; Guidelines
+
+- **Default state (Behavior 01):** Untuk default, avatar tidak menggunakan lingkaran hijau `"active"`. Indikator hijau `"online"` hanya dimunculkan jika produk mendukung fitur presence/online status.
+- **Single Profile Rule:** Jangan gunakan double avatar dalam 1 fitur profil, dan jangan mengubah garis border atau indikator hijau pada style Casual.
+
+## Variants
+
+<Canvas of={AvatarStories.Formal} />
+<Canvas of={AvatarStories.Casual} />
+<Canvas of={AvatarStories.Guidelines} />
+
+<Stories includePrimary={false} />

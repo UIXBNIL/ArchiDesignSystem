@@ -1,0 +1,43 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as BannerStories from './Banner.stories';
+
+<Meta of={BannerStories} />
+
+<Title>Banner</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+*In-line alerts* menampilkan pesan non-modal yang terhubung dengan elemen atau formulir di dalam sebuah tampilan. Tersedia dalam 2 gaya utama: **Formal** (banner ringkas `informative` & `alert`) dan **Casual** (kartu `Alert` dengan gaya `outline` / `fill` dalam 6 state semantik).
+
+> *In-line alerts display a non-modal message associated with objects in a view. These are often used in form validation, providing a place to aggregate feedback related to multiple fields.*
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Configurations &amp; Behavior
+
+- **01 Alert Banner:** Mengomunikasikan peringatan atau kondisi kritis (error sistem, peringatan keamanan, atau notifikasi prioritas tinggi) yang membutuhkan perhatian segera.
+- **02 Informative Banner:** Menyampaikan informasi penting yang bersifat non-kritis seperti pembaruan data, notifikasi umum, atau panduan.
+- **Behavior — Text Overflow:** Ketika judul atau pesan melebihi lebar horizontal yang tersedia, teks akan membungkus ke baris baru sementara tombol/ikon pojok kanan atas tetap sejajar di bagian atas.
+- **Guideline:** Jangan menumpuk beberapa banner alert secara bersamaan (*Don't Stack Alert*) dan tempatkan banner di bagian atas konten (*Place Banners At The Top*).
+
+## Variants
+
+<Canvas of={BannerStories.Formal} />
+<Canvas of={BannerStories.Casual} />
+<Canvas of={BannerStories.TextOverflow} />
+<Canvas of={BannerStories.Guidelines} />
+
+<Stories includePrimary={false} />
