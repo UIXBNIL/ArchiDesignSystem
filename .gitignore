@@ -16,6 +16,10 @@ storybook-static/
 !.env.example
 *.pem
 *.key
+*.pub
+id_rsa*
+id_ed25519*
+ssh-keygen*
 
 # Logs
 logs/
