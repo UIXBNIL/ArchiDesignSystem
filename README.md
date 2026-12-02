@@ -41,22 +41,31 @@ Package dikonfigurasi dengan nama `@uixbnil/archi-design-system`, `license: "UNL
 
 ## Cara Install di Aplikasi React Internal
 
-1. Di root proyek aplikasi consumer, tambahkan `.npmrc`:
+1. Di root proyek aplikasi consumer, tambahkan file `.npmrc`:
    ```ini
    @uixbnil:registry=https://npm.pkg.github.com
    ```
-   Pastikan developer sudah login ke GitHub Packages (`npm login --scope=@uixbnil --registry=https://npm.pkg.github.com` atau via token `NODE_AUTH_TOKEN` dengan scope `read:packages`).
 
-2. Install package:
+2. Login ke GitHub Packages menggunakan akun GitHub yang memiliki akses ke organisasi `UIXBNIL` dan **Personal Access Token (Classic)** dengan scope `read:packages`:
+   ```bash
+   npm login --scope=@uixbnil --auth-type=legacy --registry=https://npm.pkg.github.com
+   ```
+   *(Masukkan username GitHub Anda, lalu tempel GitHub PAT sebagai password. Untuk CI/CD, gunakan environment variable `NODE_AUTH_TOKEN`.)*
+
+3. Install package:
    ```bash
    npm install @uixbnil/archi-design-system
    ```
 
-3. Import stylesheet dan komponen di root aplikasi (`src/main.tsx` / `src/App.tsx`):
+4. Import stylesheet dan komponen di root aplikasi (`src/main.tsx` atau `src/App.tsx`):
    ```tsx
    import '@uixbnil/archi-design-system/style.css';
    import { Button, Dialog, NavigationBar } from '@uixbnil/archi-design-system';
    ```
 
-4. **Aset Ikon Material (`@material-design-icons/svg`):**
-   Salin ikon SVG dari `node_modules/@material-design-icons/svg` ke `public/icons/material` pada aplikasi consumer (atau atur base URL melalui `setArchiIconBaseUrl('/path/ikon')`).
+5. **Siapkan Aset Ikon Material (`@material-design-icons/svg`):**
+   Salin folder SVG dari dependency ikon ke folder `public/icons/material` aplikasi Anda:
+   ```bash
+   mkdir -p public/icons && cp -R node_modules/@material-design-icons/svg public/icons/material
+   ```
+   *(Atau arahkan ke path kustom menggunakan `setArchiIconBaseUrl('/path/ikon')`.)*
