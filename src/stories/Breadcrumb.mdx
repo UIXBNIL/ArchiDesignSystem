@@ -1,0 +1,44 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as BreadcrumbStories from './Breadcrumb.stories';
+
+<Meta of={BreadcrumbStories} />
+
+<Title>Breadcrumb</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+**Breadcrumb** menampilkan hierarki dan konteks navigasi terkait lokasi pengguna di dalam aplikasi. Disusun menggunakan elemen semantik `&lt;nav aria-label="Breadcrumb"&gt;` dan `&lt;ol&gt;` dengan pemisah dekoratif berbasis CSS, pemotongan label satu baris (*single-line ellipsis*), serta menu *overflow* hierarkis saat jalur melebihi 3–4 tingkat.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Configurations &amp; Behavior
+
+- **01 Default Inline:** Secara bawaan, item breadcrumb dirender sejajar horizontal dari kiri ke kanan mengikuti urutan baca hierarki (akar hingga halaman saat ini).
+- **Behavior 01 — Consistent Hierarchy:** Item terakhir ditandai secara otomatis dengan `aria-current="page"` dan bobot `semibold` sebagai indikator non-warna.
+- **Behavior 02 — Overflow Menu:** Ketika jumlah item melampaui `maxItems` (default `4`), level tengah diringkas di balik tombol `...`. Membuka menu akan menampilkan seluruh item hierarki dari akar ke halaman aktif beserta dukungan keyboard (`ArrowDown`, `ArrowUp`, `Home`, `End`, `Escape`).
+
+## Guidelines
+
+- **01 Don&apos;t Wrap Breadcrumb List Items:** Item breadcrumb selalu berada dalam satu baris (`flex-wrap: nowrap`). Gunakan prop `maxItemWidth` untuk memotong teks label ancestor dengan elipsis tanpa menghapus teks utuh dari DOM.
+- **02 Don&apos;t Show Too Many Breadcrumbs at Once:** Ringkas jalur yang terlalu dalam setelah 3–4 level ke dalam menu *overflow* `...` agar header tetap bersih.
+
+## Variants
+
+<Canvas of={BreadcrumbStories.ConfigurationsAndSeparators} />
+<Canvas of={BreadcrumbStories.SingleLineTruncation} />
+<Canvas of={BreadcrumbStories.Guidelines} />
+
+<Stories includePrimary={false} />

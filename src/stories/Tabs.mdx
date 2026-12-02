@@ -1,0 +1,31 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as TabsStories from './Tabs.stories';
+
+<Meta of={TabsStories} />
+
+<Title>Tabs</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+**Tabs** (`822:1754`) mengorganisasi tampilan paralel pada halaman yang sama dengan varian `show icon=true | false`, indikator garis bawah ber-border agar tetap terlihat di mode kontras tinggi, *overflow* gulir horizontal satu baris, dan navigasi keyboard (`ArrowLeft`, `ArrowRight`, `Home`, `End`).
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Variants
+
+<Canvas of={TabsStories.Variants} />
+
+<Stories includePrimary={false} />

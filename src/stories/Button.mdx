@@ -1,0 +1,49 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as ButtonStories from './Button.stories';
+
+<Meta of={ButtonStories} />
+
+<Title>Button</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+**Button** memicu aksi utama, navigasi, atau operasi terkait dalam antarmuka Archi. Tersedia dalam 2 keluarga gaya: **Formal** (4 intent semantik: `primary`, `neutral`, `accent`, `negative` × `filled` / `outline` dalam 4 skala tinggi) dan **Casual** (`filled`, `outline`, `clear` dalam 3 ukuran), serta komponen **`SplitButton`** untuk menyatukan aksi utama dan menu aksi terkait.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Configurations &amp; Behavior
+
+- **01 Label &amp; Icon-Only Tooltip:** Tombol dapat menampilkan teks, kombinasi ikon + teks, atau hanya ikon (`iconOnly`) dengan tooltip otomatis saat *hover* maupun *focus-visible*.
+- **02–05 Semantic Intent (`Formal`):** Gunakan `primary` untuk CTA utama, `neutral` untuk aksi pendukung/batal, `accent` untuk sorotan merek sekunder, dan `negative` untuk aksi destruktif.
+- **06 Style Appearance:** `filled` memberikan penekanan tertinggi, `outline` untuk aksi sekunder berbingkai, dan `clear` (khusus `casual`) untuk aksi ringan tanpa border/latar default.
+- **07 Size Scale:** `formal` mendukung `xl` (48px), `lg` (44px), `md` (40px), dan `sm` (36px); `casual` mendukung `lg` (44px), `md` (42px), dan `sm` (40px).
+- **08 Split Button:** Gunakan `SplitButton` untuk mengelompokkan aksi turunan yang berhubungan pada satu tombol tanpa memenuhi layar dengan banyak tombol terpisah.
+- **09 Justified (`fullWidth`):** Perluas lebar tombol 100% mengikuti lebar container pada modal, sheet, atau halaman mobile.
+- **10–11 Disable &amp; Loading:** State `loading` menampilkan spinner indeterminate, menandai `aria-busy="true"`, dan mencegah klik berulang sambil mematuhi `prefers-reduced-motion`.
+
+## Guidelines
+
+- **01 Don&apos;t Override Color:** Selalu pilih token `intent` yang sesuai daripada mengganti warna tombol secara manual agar kontras aksesibilitas dan hierarki sistem tetap terjaga.
+- **02 Use Split Button for Related Actions:** Hindari menjejalkan terlalu banyak tombol *filled* sejajar; gabungkan varian aksi (mis. *Simpan*, *Simpan sebagai Draf*, *Ekspor*) ke dalam `SplitButton`.
+
+## Variants
+
+<Canvas of={ButtonStories.FormalMatrix} />
+<Canvas of={ButtonStories.CasualMatrix} />
+<Canvas of={ButtonStories.StatesAndFeatures} />
+<Canvas of={ButtonStories.Guidelines} />
+
+<Stories includePrimary={false} />

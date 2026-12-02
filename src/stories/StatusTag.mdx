@@ -1,0 +1,31 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as StatusTagStories from './StatusTag.stories';
+
+<Meta of={StatusTagStories} />
+
+<Title>StatusTag</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+**StatusTag** (`879:16307`) menampilkan status entitas secara ringkas (`height: 22px`) dalam varian Figma `default`, `positive`, `warning`, serta ekstensi `danger` dan `info` dengan indikator titik warna maupun ikon opsional.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Variants
+
+<Canvas of={StatusTagStories.AllVariants} />
+
+<Stories includePrimary={false} />

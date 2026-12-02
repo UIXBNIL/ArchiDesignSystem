@@ -1,0 +1,29 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as MenuStories from './Menu.stories';
+
+<Meta of={MenuStories} />
+
+<Title>Menu</Title>
+<Subtitle>Archi Foundation Component — Version 1.0</Subtitle>
+
+**Menu** (`935:3276`) berukuran `217px` dengan item setinggi `42px` dan mendukung 4 mode pemilihan Figma (`single`, `icon`, `status`, dan `multiple`), pengelompokan `<hr>` (`withGroup`), navigasi keyboard (`ArrowUp`/`ArrowDown`/`Home`/`End`/`Escape`), serta mode popover opsional.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Variants
+
+<Canvas of={MenuStories.AllVariants} />
+
+<Stories includePrimary={false} />

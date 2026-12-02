@@ -1,0 +1,42 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as BadgeStories from './Badge.stories';
+
+<Meta of={BadgeStories} />
+
+<Title>Badge</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+**Badge** digunakan untuk menampilkan indikator jumlah (*numeric counter*), titik notifikasi (*dot*), atau label status/kategori *inline* pada elemen UI. Tersedia dalam 2 gaya utama: **Formal** (`counter` &amp; `notification` dot) dan **Casual** (`fill` / `outline` dalam 6 state semantik, 3 ukuran, serta bentuk *rounded* / *pill*).
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Configurations &amp; Behavior
+
+- **01 Badges Type:** Tersedia tiga tipe penggunaan: *numeric* (`counter` untuk menampilkan jumlah), *dot* (`notification` 4px tanpa angka), dan *label* (teks status atau kategori inline).
+- **02 Placement Position:** Posisi default badge *formal* adalah kanan atas elemen target (`top-right`), mendukung `top-left` untuk layout RTL, dan menghindari penempatan di bawah agar tidak menutupi konten.
+- **03 Semantic Color:** Merah (`error`) = kritis/belum dibaca, Kuning (`warning`) = peringatan, Hijau (`success`) = sukses/aktif, Biru (`info`) = informasional, Abu-abu (`neutral`) = netral/nonaktif, Pacific Blue (`default`) = merek/unggulan.
+- **04 Inline &amp; Tag Variants:** Mendukung bentuk *pill* (`shape="pill"`) dengan ikon opsional untuk kategorisasi.
+- **Behavior — Count Overflow:** Nilai `count` di atas `99` (`maxCount`) otomatis ditampilkan sebagai **`99+`** agar ukuran badge tetap ringkas dan tidak merusak tata letak.
+
+## Variants
+
+<Canvas of={BadgeStories.Formal} />
+<Canvas of={BadgeStories.CasualMatrix} />
+<Canvas of={BadgeStories.InlineAndTags} />
+<Canvas of={BadgeStories.Guidelines} />
+
+<Stories includePrimary={false} />

@@ -1,0 +1,38 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as ButtonGroupStories from './ButtonGroup.stories';
+
+<Meta of={ButtonGroupStories} />
+
+<Title>ButtonGroup</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+**ButtonGroup** mengelompokkan tombol aksi atau pemilih *segmented* yang saling terhubung dengan border bersama. Mengikuti Figma Archi Foundation (`711:7406`) dalam dua skala tinggi: **Medium** (`36px`) dan **Small** (`24px`), serta mendukung mode tunggal/multi-segmen (`secondary button`), orientasi horizontal/vertikal, toggle (`single` / `multiple`), dan navigasi keyboard `role="toolbar"`.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Behavior &amp; Accessibility
+
+- **Action vs Toggle (`selectionMode`):** Gunakan `selectionMode="none"` untuk tombol aksi langsung (seperti *Prev/Next* pada carousel) tanpa atribut `aria-pressed`, dan gunakan `"single"` / `"multiple"` ketika segmen menyimpan status aktif melalui `aria-pressed`.
+- **Show Icon / No Icon (`showIcon`):** Gunakan `showIcon={true}` untuk menampilkan ikon bersama label atau `showIcon={false}` untuk tampilan teks saja tanpa ikon (segmen `iconOnly` tetap mempertahankan ikonnya).
+- **Single Tab Stop (`role="toolbar"`):** Dalam mode toolbar, seluruh grup memiliki satu *tab stop*; gunakan tombol panah (`ArrowLeft`/`ArrowRight` atau `ArrowUp`/`ArrowDown` pada mode vertikal), `Home`, dan `End` untuk berpindah antar segmen, termasuk segmen berstatus `aria-disabled="true"`.
+- **Responsive Touch Target:** Pada perangkat sentuh (`pointer: coarse`), ukuran `sm` (`24px`) otomatis membesar ke tinggi sentuh yang nyaman tanpa merusak desain desktop.
+
+## Variants
+
+<Canvas of={ButtonGroupStories.SizesAndPairs} />
+
+<Stories includePrimary={false} />

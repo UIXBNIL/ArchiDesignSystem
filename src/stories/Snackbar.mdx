@@ -1,0 +1,31 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as SnackbarStories from './Snackbar.stories';
+
+<Meta of={SnackbarStories} />
+
+<Title>Snackbar</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+**Snackbar** (`877:16217`) menyampaikan umpan balik status singkat (`height: 44px`) setelah aksi pengguna tanpa memblokir interaksi layar. Tersedia varian Figma **`neutral`** dan **`negative`** (serta `positive` &amp; `informative`) lengkap dengan tombol aksi, jeda otomatis saat *hover* atau fokus, serta region `role="status"`.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Variants
+
+<Canvas of={SnackbarStories.Variants} />
+
+<Stories includePrimary={false} />

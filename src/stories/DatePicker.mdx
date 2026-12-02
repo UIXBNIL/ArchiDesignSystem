@@ -1,0 +1,37 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as DatePickerStories from './DatePicker.stories';
+
+<Meta of={DatePickerStories} />
+
+<Title>DatePicker</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+**DatePicker** memudahkan pengguna memilih tanggal tunggal, rentang tanggal (`range`), maupun kombinasi tanggal dan waktu (`showTime`). Mengikuti struktur Figma Archi Foundation (`800:9763`) pada kepadatan `desktop` (`300px`) dan `mobile`, termasuk warna akhir pekan, indikator titik event (`4×4px`), serta penyimpanan format ISO `YYYY-MM-DD` bebas pergeseran zona waktu.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Behavior &amp; Features
+
+- **Location-Agnostic Date Strings:** Seluruh nilai tanggal disimpan sebagai string kalender `YYYY-MM-DD` agar tidak meleset 1 hari akibat konversi UTC lokal.
+- **Range &amp; Event Dots:** Mendukung gaya khusus ujung rentang (`start` / `end` / `in-range`) serta titik indikator 4×4 pada tanggal bertanda (`markedDates`).
+- **Inline vs Popover:** Dapat ditampilkan langsung di kanvas (`inline`) atau dipicu dari kolom input `FieldShell` dengan penutupan klik di luar maupun tombol `Escape`.
+
+## Variants
+
+<Canvas of={DatePickerStories.DesktopMobileAndRange} />
+
+<Stories includePrimary={false} />

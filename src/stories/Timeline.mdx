@@ -1,0 +1,31 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as TimelineStories from './Timeline.stories';
+
+<Meta of={TimelineStories} />
+
+<Title>Timeline</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+**Timeline** (`880:16472`) menampilkan kronologi aktivitas dan tahapan persetujuan (`Approve` / `Rejected`) dengan dua gaya penanda Figma: **`with icon=true`** (ikon bulat `24px`) dan **`with icon=false`** (titik dot `8px`).
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Variants
+
+<Canvas of={TimelineStories.IconVsDots} />
+
+<Stories includePrimary={false} />

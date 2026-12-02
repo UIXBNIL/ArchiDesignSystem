@@ -1,0 +1,29 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as DrawerStories from './Drawer.stories';
+
+<Meta of={DrawerStories} />
+
+<Title>Drawer</Title>
+<Subtitle>Archi Foundation Component — Version 1.0</Subtitle>
+
+**Drawer** (`901:6189`) menyatukan **Side Sheet** (`desktop` `460px`, `mobile` `360px`) dan **Bottom Sheet** (`416×327` dengan drag handle), lengkap dengan varian header `main` dan `child`.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Side Sheet & Bottom Sheet
+
+<Canvas of={DrawerStories.SideSheetAndBottomSheet} />
+
+<Stories includePrimary={false} />

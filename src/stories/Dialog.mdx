@@ -1,0 +1,29 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as DialogStories from './Dialog.stories';
+
+<Meta of={DialogStories} />
+
+<Title>Dialog</Title>
+<Subtitle>Archi Foundation Component — Version 1.0</Subtitle>
+
+**Dialog** (`894:3950`) menggunakan elemen HTML native `<dialog>` dengan `showModal()`, dukungan tombol `Escape`, penutupan backdrop, `overscroll-behavior: contain`, dan 3 ukuran standar Figma (`small` `362px`, `medium` `742px`, `large` `1120px`).
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Sizes & Actions Alignment
+
+<Canvas of={DialogStories.InlineSizesPreview} />
+
+<Stories includePrimary={false} />

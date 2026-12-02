@@ -1,0 +1,29 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as NotificationStories from './Notification.stories';
+
+<Meta of={NotificationStories} />
+
+<Title>Notification</Title>
+<Subtitle>Archi Foundation Component — Version 1.0</Subtitle>
+
+**Notification** (`975:7960`) menampilkan panel notifikasi selebar `440px` dengan kategori `activity` (avatar, indikator belum dibaca, status approval, lampiran file, atau kutipan komentar) dan `updates`.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Activity vs Updates
+
+<Canvas of={NotificationStories.ActivityAndUpdatesSideBySide} />
+
+<Stories includePrimary={false} />

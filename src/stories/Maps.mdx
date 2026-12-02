@@ -1,0 +1,29 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as MapsStories from './Maps.stories';
+
+<Meta of={MapsStories} />
+
+<Title>Maps</Title>
+<Subtitle>Archi Foundation Component — Version 1.0</Subtitle>
+
+**Maps** (`934:3017`) membungkus kanvas peta (`min 300×300`) lengkap dengan kontrol standar Figma: pengalih tipe peta (`Default` / `Satelit`), kontrol zoom (`+`/`-`), tombol lokasi saat ini (`my_location`), dan penanda pin interaktif.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Map Layer Modes
+
+<Canvas of={MapsStories.DefaultVsSatellite} />
+
+<Stories includePrimary={false} />

@@ -1,0 +1,29 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as AppBarStories from './AppBar.stories';
+
+<Meta of={AppBarStories} />
+
+<Title>AppBar</Title>
+<Subtitle>Archi Foundation Component — Version 1.0</Subtitle>
+
+**AppBar** (`889:3727`) menampilkan bilah navigasi atas layar untuk tampilan seluler dan responsif dalam dua kepadatan Figma: `small` (`72px` satu baris) dan `medium` (`113px` dengan area judul diperluas).
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Variants
+
+<Canvas of={AppBarStories.SmallAndMediumVariants} />
+
+<Stories includePrimary={false} />

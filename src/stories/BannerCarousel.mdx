@@ -1,0 +1,38 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as BannerCarouselStories from './BannerCarousel.stories';
+
+<Meta of={BannerCarouselStories} />
+
+<Title>BannerCarousel</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+**BannerCarousel** menampilkan rangkaian *banner* promosi atau informasi fitur secara horizontal berbasis native *CSS Scroll Snap*. Mengikuti Figma Archi Foundation (`723:8480`) dalam dua mode tata letak utama: **`Center=False`** (satu slide penuh) dan **`Center=True`** (slide aktif di tengah dengan slide samping mengintip).
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Behavior &amp; Accessibility
+
+- **Native Scroll Snap:** Track mendukung geser sentuh/trackpad horizontal dengan `scroll-snap-type: x mandatory` dan `overscroll-behavior-x: contain` agar guliran di ujung tidak menggeser riwayat peramban.
+- **Target Sentuh &amp; Kontras Indikator:** Setiap titik paginasi memiliki bidang tekan minimal `24×24px` (WCAG 2.5.8), dan indikator aktif melebar menjadi kapsul (`22px`) beserta border kontras (`aria-current="true"`).
+- **Screen Reader &amp; Fokus:** Setiap slide ditandai `role="group"` + `aria-roledescription="slide"`, perubahan slide diumumkan melalui region `aria-live="polite"`, dan fokus otomatis dipindahkan jika tombol panah non-looping mencapai ujung.
+- **Auto-Play Aman:** Mode `autoPlay` otomatis berhenti saat pengguna mengarahkan kursor (*hover*), memfokuskan kontrol (*focus*), menekan tombol jeda, atau mengaktifkan `prefers-reduced-motion`.
+
+## Variants
+
+<Canvas of={BannerCarouselStories.CenterAndDefaultComparison} />
+
+<Stories includePrimary={false} />

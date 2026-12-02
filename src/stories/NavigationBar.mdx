@@ -1,0 +1,29 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as NavigationBarStories from './NavigationBar.stories';
+
+<Meta of={NavigationBarStories} />
+
+<Title>NavigationBar</Title>
+<Subtitle>Archi Foundation Component — Version 1.0</Subtitle>
+
+**NavigationBar** (`1141:16204`) mencakup bilah navigasi **Desktop** (`formal` `96px` dan `casual` `120px`) dengan `<header>` + `<nav>` + `aria-current="page"`, serta **BottomNavigationBar** seluler dalam gaya `fill` (`71px`) dan `line` (`66px`).
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Mobile Bottom Bar Styles
+
+<Canvas of={NavigationBarStories.BottomBarVariants} />
+
+<Stories includePrimary={false} />

@@ -78,6 +78,21 @@ const CORE_FIGMA_ICONS: Record<string, string> = {
   'archi-notification': archiNotification,
 };
 
+let archiIconBaseUrl = '/icons/material';
+
+/**
+ * Configures the base URL used to resolve Material SVG icon assets when running
+ * inside a host application (default: `/icons/material`).
+ */
+export function setArchiIconBaseUrl(baseUrl: string): void {
+  archiIconBaseUrl = baseUrl.replace(/\/+$/, '');
+}
+
+/** Returns the active Material SVG icon base URL. */
+export function getArchiIconBaseUrl(): string {
+  return archiIconBaseUrl;
+}
+
 export function resolveIconSrc(name: string, variant: IconVariant): string {
   if (name === 'archi-profile' || name === 'archi-notification') {
     return CORE_FIGMA_ICONS[name];
@@ -86,7 +101,7 @@ export function resolveIconSrc(name: string, variant: IconVariant): string {
   if (CORE_FIGMA_ICONS[exactKey]) {
     return CORE_FIGMA_ICONS[exactKey];
   }
-  return `/icons/material/${variant}/${name}.svg`;
+  return `${archiIconBaseUrl}/${variant}/${name}.svg`;
 }
 
 /**

@@ -1,0 +1,31 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as LinkStories from './Link.stories';
+
+<Meta of={LinkStories} />
+
+<Title>Link</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+**Link** (`877:16100`) menyediakan komponen navigasi tautan dalam tiga nada warna Figma (**`normal`**, **`invert`**, **`quiet`**) dan dua ukuran (**`md`** &amp; **`sm`**), lengkap dengan dukungan tautan eksternal (`rel="noopener noreferrer"` + ikon `open_in_new`) dan status nonaktif semantik.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Variants
+
+<Canvas of={LinkStories.AllVariants} />
+
+<Stories includePrimary={false} />

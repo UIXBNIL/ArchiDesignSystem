@@ -1,0 +1,31 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as ThumbnailStories from './Thumbnail.stories';
+
+<Meta of={ThumbnailStories} />
+
+<Title>Thumbnail</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+**Thumbnail** (`880:16441`) menampilkan pratinjau media berukuran ringkas dalam tiga bentuk Figma: **`square`** (`32×32`), **`landscape`** (`56×32`), dan **`circle`** (`32×32`), beserta placeholder otomatis jika gambar gagal dimuat.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Variants
+
+<Canvas of={ThumbnailStories.Variants} />
+
+<Stories includePrimary={false} />

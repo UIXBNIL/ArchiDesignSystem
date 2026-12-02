@@ -1,0 +1,29 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as FloatingActionBarStories from './FloatingActionBar.stories';
+
+<Meta of={FloatingActionBarStories} />
+
+<Title>FloatingActionBar</Title>
+<Subtitle>Archi Foundation Component — Version 1.0</Subtitle>
+
+**FloatingActionBar** (`909:12797`) menyediakan bilah aksi mengambang gelap (`#262626`) untuk dua skenario utama: `submission` (`472×52`) untuk simpan/batal perubahan formulir dan `bulk` (`693×44`) untuk aksi massal item terpilih.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Variants
+
+<Canvas of={FloatingActionBarStories.SubmissionAndBulkVariants} />
+
+<Stories includePrimary={false} />

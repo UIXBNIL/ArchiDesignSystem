@@ -1,0 +1,37 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as InputStories from './Input.stories';
+
+<Meta of={InputStories} />
+
+<Title>Input &amp; Form Controls</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+Rangkaian komponen formulir Archi Foundation (`867:13783`) mencakup **`Input`**, **`Textarea`**, **`Select`**, **`Checkbox`**, **`Radio` / `RadioGroup`**, dan **`FileUpload`**. Seluruh kontrol mendukung mode permukaan `outline` &amp; `filled`, tiga ukuran (`lg`, `md`, `sm`), tujuh *state* semantik (`default`, `success`, `warning`, `error`, `info`, `verified`, `disabled`), serta sinkronisasi aksesibilitas `:user-invalid` dan `aria-invalid`.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Behavior &amp; Accessibility
+
+- **Accessible Error Sync:** `aria-invalid="false"` dipertahankan hingga interaksi pengguna memicu `:user-invalid` atau validasi gagal, sehingga pembaca layar tidak langsung mengumumkan error saat pengguna baru memasuki kolom kosong.
+- **Password &amp; Clear Controls:** Tipe `password` menyediakan tombol toggle aksesibel (`aria-pressed`), dan mode `clearable` menyertakan tombol hapus cepat.
+- **Unified Form Chrome (`FieldShell`):** Label, indikator wajib (`*`), teks bantuan, serta pesan status/error otomatis terhubung melalui `aria-describedby`.
+
+## Variants
+
+<Canvas of={InputStories.StatesAndControlsShowcase} />
+
+<Stories includePrimary={false} />

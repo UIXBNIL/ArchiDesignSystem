@@ -34,5 +34,4 @@ coverage/
 
 # macOS & editor artifacts
 .DS_Store
-*.swp
-*.swo
+*.sw?

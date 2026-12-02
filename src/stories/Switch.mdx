@@ -1,0 +1,31 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as SwitchStories from './Switch.stories';
+
+<Meta of={SwitchStories} />
+
+<Title>Switch</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+**Switch** (`887:2428`) menyediakan kontrol pengalih biner *on/off* (`role="switch"`) dalam ukuran Figma `20px`, mendukung posisi label kiri/kanan (`labelSide="left" | "right"`) dan status `disabled`.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Variants
+
+<Canvas of={SwitchStories.AllStates} />
+
+<Stories includePrimary={false} />

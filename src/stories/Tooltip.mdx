@@ -1,0 +1,38 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as TooltipStories from './Tooltip.stories';
+
+<Meta of={TooltipStories} />
+
+<Title>Tooltip</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+**Tooltip** menampilkan penjelasan singkat kontekstual saat pengguna mengarahkan kursor (*hover*), memindahkan fokus keyboard, atau mengetuk pemicu (`click` *toggletip*). Mengikuti Figma Archi Foundation (`887:2504`) dan standar **WCAG 1.4.13** (*Dismissible, Hoverable, Persistent*).
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Behavior &amp; WCAG 1.4.13
+
+- **Dismissible (`Escape`):** Menekan tombol `Escape` langsung menutup tooltip tanpa menggeser kursor atau memindahkan fokus keyboard.
+- **Hoverable:** Pengguna dapat memindahkan kursor langsung ke atas teks *bubble* tooltip tanpa membuatnya hilang secara tiba-tiba.
+- **Persistent &amp; Auto-Flip:** Tooltip tetap tampil selama pemicu aktif (hover/focus/toggle) dan otomatis membalik arah bila mendekati batas layar (`placement` flip).
+- **Tooltip vs Toggletip (`trigger`):** Gunakan `trigger="hover"` (`aria-describedby`) untuk keterangan singkat pada tombol/link beraksi, dan gunakan `trigger="click"` (`aria-expanded`) pada ikon informasi (`info`) khusus yang hanya membuka penjelasan.
+
+## Variants
+
+<Canvas of={TooltipStories.PlacementsAndTriggers} />
+
+<Stories includePrimary={false} />

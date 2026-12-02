@@ -1,0 +1,40 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as ChipsStories from './Chips.stories';
+
+<Meta of={ChipsStories} />
+
+<Title>Chips</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+**Chips** (`height: 24px`) membantu mengkategorikan konten, mewakili kata kunci/filter/orang, atau menampilkan item terpilih secara ringkas. Mengikuti Figma Archi Foundation (`726:10943`) beserta komposisi **`ChipGroup`** dengan jarak antar chip `8px`.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Configurations &amp; Behavior
+
+- **01 Label &amp; 03 With Icon:** Label wajib ada pada chip, dan dapat dipadukan dengan ikon opsional (`iconName` / `showIcon`).
+- **02 Removeable:** Menambahkan `onRemove` otomatis menampilkan tombol `×` (`close`) yang terpisah dari tombol utama agar tidak menghasilkan elemen interaktif bersarang.
+- **04 Disable:** Menonaktifkan interaksi chip dan menerapkan token netral redup Figma.
+- **Behavior 01 — Keyboard Focus:** Mendukung indikator `:focus-visible` yang jelas pada chip interaktif, tombol hapus, maupun chip terpotong.
+- **Behavior 02 — Truncation + Tooltip:** Saat `maxWidth` atau ruang container membuat label terpotong elipsis (`...`), `Chips` otomatis menampilkan komponen **`Tooltip`** berisi teks penuh saat *hover* maupun *focus*.
+- **Behavior 03 — Group Overflow:** Bungkus dengan **`ChipGroup`** untuk membungkus otomatis ke baris berikutnya dengan gap `8px`.
+
+## Variants
+
+<Canvas of={ChipsStories.Configurations} />
+
+<Stories includePrimary={false} />

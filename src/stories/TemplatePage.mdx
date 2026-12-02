@@ -1,0 +1,29 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as TemplatePageStories from './TemplatePage.stories';
+
+<Meta of={TemplatePageStories} />
+
+<Title>TemplatePage</Title>
+<Subtitle>Archi Foundation Component — Version 1.0</Subtitle>
+
+**TemplatePage** (`1139:15001`) menyusun kerangka halaman lengkap dengan memadukan `NavigationBar` / `AppBar`, `Breadcrumb`, kepala konten halaman, `Spot` slot konten, serta `BottomNavigationBar` untuk tampilan seluler.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Mobile Shell
+
+<Canvas of={TemplatePageStories.MobileTemplatePreview} />
+
+<Stories includePrimary={false} />

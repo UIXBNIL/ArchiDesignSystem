@@ -1,0 +1,31 @@
+import {
+  Canvas,
+  Controls,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks';
+import * as SpotStories from './Spot.stories';
+
+<Meta of={SpotStories} />
+
+<Title>Spot</Title>
+<Subtitle>
+  Archi Foundation Component — Version 1.0
+</Subtitle>
+
+**Spot** (`867:15086`) menyediakan kontainer *placeholder* dan slot teks atau area (`spot / area` &amp; `spot / text`) dengan pengaturan perataan `center=true | false`.
+
+<Primary />
+
+## Interactive Controls
+
+<Controls />
+
+## Variants
+
+<Canvas of={SpotStories.Variants} />
+
+<Stories includePrimary={false} />
