@@ -1,5 +1,10 @@
 import type { Preview } from '@storybook/react-vite';
 import '../src/index.css';
+import { setArchiIconBaseUrl } from '../src/components/Icon';
+
+if (typeof window !== 'undefined') {
+  setArchiIconBaseUrl(new URL('icons/material', window.location.href).href);
+}
 
 const preview: Preview = {
   parameters: {

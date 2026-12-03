@@ -38,8 +38,8 @@
     "build:lib": "vite build --config vite.config.lib.ts && tsc -p tsconfig.build.json && node scripts/copy-lib-assets.mjs",
     "prepublishOnly": "npm run build:lib",
     "preview": "vite preview",
-    "storybook": "node --import ./scripts/storybook-bracket-fix.mjs ./node_modules/.bin/storybook dev -p 6006 --no-open",
-    "build-storybook": "node --import ./scripts/storybook-bracket-fix.mjs ./node_modules/.bin/storybook build"
+    "storybook": "node --import ./scripts/storybook-bracket-fix.mjs ./node_modules/storybook/dist/bin/dispatcher.js dev -p 6006 --no-open",
+    "build-storybook": "node --import ./scripts/storybook-bracket-fix.mjs ./node_modules/storybook/dist/bin/dispatcher.js build"
   },
   "dependencies": {
     "@material-design-icons/svg": "^0.14.15"
