@@ -3,8 +3,8 @@ import { create } from 'storybook/theming';
 
 const archiTheme = create({
   base: 'light',
-  brandTitle: 'Archi Foundation 1.0.0',
-  brandImage: './archi-brand.svg',
+  brandTitle: 'Archi Design System',
+  brandImage: './archi-brand.png',
   brandTarget: '_self',
 
   // Typography
